@@ -178,16 +178,16 @@
         "waterResistance": 0
     },
     "Arkvulcan Mail Gamma": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 68,
+        "description": "Chest armor made from special Arkveld materials. Its many scars evoke the valor of the Arch-tempered.",
+        "dragonResistance": -3,
+        "fireResistance": 2,
         "groupSkill": [
             "Lord's Soul"
         ],
         "iceResistance": 0,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Arkveld's Hunger"
         ],
@@ -199,7 +199,7 @@
             3,
             2
         ],
-        "thunderResistance": 0,
+        "thunderResistance": -1,
         "type": "chest",
         "waterResistance": 0
     },
@@ -228,9 +228,35 @@
         "type": "chest",
         "waterResistance": -2
     },
+    "Azure Age Haori Alpha": {
+        "defense": 66,
+        "description": "Armor that glitters like the azure star. A haori filled with the hopes and determination of a wild heart.",
+        "dragonResistance": 3,
+        "fireResistance": 2,
+        "groupSkill": [
+            "Fortifying Pelt"
+        ],
+        "iceResistance": 0,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [
+            "Leviathan's Fury"
+        ],
+        "skills": {
+            "Adrenaline Rush": 1,
+            "Latent Power": 1,
+            "Quick Sheathe": 1
+        },
+        "slots": [
+            3
+        ],
+        "thunderResistance": 0,
+        "type": "chest",
+        "waterResistance": 4
+    },
     "Azuz Apron Alpha": {
         "defense": 44,
-        "description": "Chest armor worn in the village of the Everforge. Large medallions denoting mastery are sewn on as reinforcement. ",
+        "description": "Chest armor worn in the village of the Everforge. Large medallions denoting mastery are sewn on as reinforcement.",
         "dragonResistance": 1,
         "fireResistance": 4,
         "groupSkill": [
@@ -1533,6 +1559,31 @@
         "type": "chest",
         "waterResistance": 1
     },
+    "Gala Suit Jacket Alpha": {
+        "defense": 66,
+        "description": "Dapper chest protection. Every gorgeous flourish speaks to your noble grace.",
+        "dragonResistance": 4,
+        "fireResistance": 1,
+        "groupSkill": [
+            "Festival Spirit"
+        ],
+        "iceResistance": 1,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [],
+        "skills": {
+            "Coalescence": 2,
+            "Divine Blessing": 1
+        },
+        "slots": [
+            2,
+            2,
+            1
+        ],
+        "thunderResistance": 1,
+        "type": "chest",
+        "waterResistance": 1
+    },
     "Gelidron Backpack Alpha": {
         "defense": 66,
         "description": "A highly elastic Gelidron-shaped backpack that grants impressive storage capacity. Opens via the mouth, obviously.",
@@ -1595,7 +1646,7 @@
         "rarity": 8,
         "setSkill": [
             "Rathalos's Flare",
-            "Guardian Arkveld's Vitality"
+            "Gogmapocalypse"
         ],
         "skills": {
             "Adrenaline Rush": 2,
@@ -2938,16 +2989,16 @@
         "waterResistance": 1
     },
     "Sororal Coat Alpha": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 66,
+        "description": "Chest armor beloved by ace hunter Nadia. A fine piece forged to her exact specifications.",
+        "dragonResistance": 3,
+        "fireResistance": 4,
         "groupSkill": [
             "Glory's Favor"
         ],
-        "iceResistance": 0,
+        "iceResistance": 1,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Gore Magala's Tyranny"
         ],
@@ -2957,9 +3008,9 @@
             "Stamina Surge": 2
         },
         "slots": [],
-        "thunderResistance": 0,
+        "thunderResistance": 1,
         "type": "chest",
-        "waterResistance": 0
+        "waterResistance": 1
     },
     "Udra Miremail": {
         "defense": 26,

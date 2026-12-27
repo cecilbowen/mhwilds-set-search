@@ -183,16 +183,16 @@
         "waterResistance": 0
     },
     "Arkvulcan Greaves Gamma": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 68,
+        "description": "Leg armor made from special Arkveld materials. Its many scars evoke the solitude of the Arch-tempered.",
+        "dragonResistance": -3,
+        "fireResistance": 2,
         "groupSkill": [
             "Lord's Soul"
         ],
         "iceResistance": 0,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Arkveld's Hunger"
         ],
@@ -204,7 +204,7 @@
             3,
             3
         ],
-        "thunderResistance": 0,
+        "thunderResistance": -1,
         "type": "legs",
         "waterResistance": 0
     },
@@ -230,6 +230,33 @@
         "thunderResistance": -2,
         "type": "legs",
         "waterResistance": -2
+    },
+    "Azure Age Geta Alpha": {
+        "defense": 66,
+        "description": "Armor that glitters like the azure star. The wild heart that dreams of a new era will weather turbulent times.",
+        "dragonResistance": 3,
+        "fireResistance": 2,
+        "groupSkill": [
+            "Fortifying Pelt"
+        ],
+        "iceResistance": 0,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [
+            "Leviathan's Fury"
+        ],
+        "skills": {
+            "Adrenaline Rush": 1,
+            "Constitution": 2,
+            "Latent Power": 1
+        },
+        "slots": [
+            2,
+            1
+        ],
+        "thunderResistance": 0,
+        "type": "legs",
+        "waterResistance": 4
     },
     "Azuz Pants Alpha": {
         "defense": 44,
@@ -1589,6 +1616,31 @@
         "type": "legs",
         "waterResistance": 5
     },
+    "Gala Suit Slacks Alpha": {
+        "defense": 66,
+        "description": "Dapper leg protection. The satisfying click in their step would liven up any ballroom.",
+        "dragonResistance": 4,
+        "fireResistance": 1,
+        "groupSkill": [
+            "Festival Spirit"
+        ],
+        "iceResistance": 1,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [],
+        "skills": {
+            "Maximum Might": 1,
+            "Peak Performance": 1
+        },
+        "slots": [
+            3,
+            2,
+            1
+        ],
+        "thunderResistance": 1,
+        "type": "legs",
+        "waterResistance": 1
+    },
     "Gogmazios Greaves Alpha": {
         "defense": 68,
         "description": "Gogmazios leg armor. From beneath the earth, it wells forth on a shadowy mission to devour the world.",
@@ -1626,7 +1678,7 @@
         "rarity": 8,
         "setSkill": [
             "Gravios's Protection",
-            "Guardian Arkveld's Vitality"
+            "Gogmapocalypse"
         ],
         "skills": {
             "Agitator": 1,
@@ -2908,16 +2960,16 @@
         "waterResistance": 2
     },
     "Sororal Boots Alpha": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 66,
+        "description": "Leg armor beloved by ace hunter Nadia. Painstakingly forged to endure even the toughest missions.",
+        "dragonResistance": 3,
+        "fireResistance": 4,
         "groupSkill": [
             "Glory's Favor"
         ],
-        "iceResistance": 0,
+        "iceResistance": 1,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Gore Magala's Tyranny"
         ],
@@ -2929,9 +2981,9 @@
             3,
             2
         ],
-        "thunderResistance": 0,
+        "thunderResistance": 1,
         "type": "legs",
-        "waterResistance": 0
+        "waterResistance": 1
     },
     "Udra Miregreaves": {
         "defense": 26,

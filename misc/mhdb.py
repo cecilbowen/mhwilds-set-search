@@ -202,28 +202,15 @@ def update_detailed_data():
             if x["skill"]["kind"] == "armor"
         }.items()))
         obj["groupSkill"] = [
-            gs
-            for s in armor_sets_mhdb
-            if any(p.get("name") == name for p in s.get("pieces", []))
-            if (gs := (
-                (s.get("groupBonus") or {}).get("skill") or {}
-            ).get("name"))
+            x["skill"]["name"]
+            for x in armor_piece["skills"]
+            if x["skill"]["kind"] == "group"
         ]
         out = [
             x["skill"]["name"]
             for x in armor_piece["skills"]
             if x["skill"]["kind"] == "set"
         ]
-        for s in armor_sets_mhdb:
-            if not any(p.get("name") == name for p in s.get("pieces", [])):
-                continue
-
-            name = (
-                (s.get("bonus") or {}).get("skill") or {}
-            ).get("name")
-
-            if name:
-                out.append(name)
         obj["setSkill"] = set_overwrites.get(name) or out
         obj["rarity"] = armor_piece['rarity']
         ret[obj["type"]][clean_name] = obj

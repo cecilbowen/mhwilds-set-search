@@ -214,10 +214,15 @@
     "Gogmapocalypse": {
         "armor": [
             "Gogmazios Helm Alpha",
+            "Gogmazios Helm Beta",
             "Gogmazios Vambraces Alpha",
+            "Gogmazios Vambraces Beta",
             "Gogmazios Mail Alpha",
+            "Gogmazios Mail Beta",
             "Gogmazios Coil Alpha",
-            "Gogmazios Greaves Alpha"
+            "Gogmazios Coil Beta",
+            "Gogmazios Greaves Alpha",
+            "Gogmazios Greaves Beta"
         ],
         "description": "Increases elemental attack when large monsters become enraged.",
         "levels": [
@@ -293,19 +298,15 @@
             "G Arkveld Vambraces",
             "G Arkveld Vambraces Alpha",
             "G Arkveld Vambraces Beta",
-            "Gogmazios Vambraces Beta",
             "G Arkveld Mail",
             "G Arkveld Mail Alpha",
             "G Arkveld Mail Beta",
-            "Gogmazios Mail Beta",
             "G Arkveld Coil",
             "G Arkveld Coil Alpha",
             "G Arkveld Coil Beta",
-            "Gogmazios Coil Beta",
             "G Arkveld Greaves",
             "G Arkveld Greaves Alpha",
-            "G Arkveld Greaves Beta",
-            "Gogmazios Greaves Beta"
+            "G Arkveld Greaves Beta"
         ],
         "description": "Restores a moderate amount of health when destroying a wound on a large monster.",
         "levels": [
@@ -351,14 +352,19 @@
         "armor": [
             "Lagiacrus Helm Beta",
             "Lagiacrus Helm Alpha",
+            "Azure Age Hair Alpha",
             "Lagiacrus Braces Beta",
             "Lagiacrus Braces Alpha",
+            "Azure Age Sleeve Alpha",
             "Lagiacrus Mail Beta",
             "Lagiacrus Mail Alpha",
+            "Azure Age Haori Alpha",
             "Lagiacrus Coil Beta",
             "Lagiacrus Coil Alpha",
+            "Azure Age Obi Alpha",
             "Lagiacrus Greaves Beta",
-            "Lagiacrus Greaves Alpha"
+            "Lagiacrus Greaves Alpha",
+            "Azure Age Geta Alpha"
         ],
         "description": "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
         "levels": [
@@ -648,6 +654,7 @@
         "armor": [
             "Numinous Crown Beta",
             "Numinous Crown Alpha",
+            "Gogmazios Helm Alpha",
             "Numinous Vambraces Beta",
             "Numinous Vambraces Alpha",
             "Numinous Shroud Beta",

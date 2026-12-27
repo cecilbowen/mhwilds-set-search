@@ -181,16 +181,16 @@
         "waterResistance": 0
     },
     "Arkvulcan Coil Gamma": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 68,
+        "description": "Waist armor made from special Arkveld materials. Its many scars evoke the fortitude of the Arch-tempered.",
+        "dragonResistance": -3,
+        "fireResistance": 2,
         "groupSkill": [
             "Lord's Soul"
         ],
         "iceResistance": 0,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Arkveld's Hunger"
         ],
@@ -203,7 +203,7 @@
             2,
             1
         ],
-        "thunderResistance": 0,
+        "thunderResistance": -1,
         "type": "waist",
         "waterResistance": 0
     },
@@ -229,6 +229,33 @@
         "thunderResistance": -2,
         "type": "waist",
         "waterResistance": -2
+    },
+    "Azure Age Obi Alpha": {
+        "defense": 66,
+        "description": "Armor that glitters like the azure star. Belongs to an ambitious wild heart with unyielding passion.",
+        "dragonResistance": 3,
+        "fireResistance": 2,
+        "groupSkill": [
+            "Fortifying Pelt"
+        ],
+        "iceResistance": 0,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [
+            "Leviathan's Fury"
+        ],
+        "skills": {
+            "Adrenaline Rush": 1,
+            "Latent Power": 1,
+            "Quick Sheathe": 2
+        },
+        "slots": [
+            2,
+            1
+        ],
+        "thunderResistance": 0,
+        "type": "waist",
+        "waterResistance": 4
     },
     "Balahara Coil": {
         "defense": 12,
@@ -1608,6 +1635,30 @@
         "type": "waist",
         "waterResistance": 0
     },
+    "Gala Suit Tail Alpha": {
+        "defense": 66,
+        "description": "Dapper waist protection. The long, elegant tail is a hallmark of noble couture.",
+        "dragonResistance": 4,
+        "fireResistance": 1,
+        "groupSkill": [
+            "Festival Spirit"
+        ],
+        "iceResistance": 1,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [],
+        "skills": {
+            "Coalescence": 1,
+            "Peak Performance": 2
+        },
+        "slots": [
+            3,
+            1
+        ],
+        "thunderResistance": 1,
+        "type": "waist",
+        "waterResistance": 1
+    },
     "Gogmazios Coil Alpha": {
         "defense": 68,
         "description": "Gogmazios waistgear. Its tendrils creep grotesquely across the night, seizing control of prey.",
@@ -1645,7 +1696,7 @@
         "rarity": 8,
         "setSkill": [
             "Mizutsune's Prowess",
-            "Guardian Arkveld's Vitality"
+            "Gogmapocalypse"
         ],
         "skills": {
             "Burst": 2,
@@ -2861,16 +2912,16 @@
         "waterResistance": 2
     },
     "Sororal Coil Alpha": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 66,
+        "description": "Waist armor beloved by ace hunter Nadia. Specially constructed to increase reaction time.",
+        "dragonResistance": 3,
+        "fireResistance": 4,
         "groupSkill": [
             "Glory's Favor"
         ],
-        "iceResistance": 0,
+        "iceResistance": 1,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Gore Magala's Tyranny"
         ],
@@ -2879,9 +2930,9 @@
             "Evade Extender": 2
         },
         "slots": [],
-        "thunderResistance": 0,
+        "thunderResistance": 1,
         "type": "waist",
-        "waterResistance": 0
+        "waterResistance": 1
     },
     "Suja Sash Alpha": {
         "defense": 44,

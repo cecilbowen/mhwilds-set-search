@@ -183,16 +183,16 @@
         "waterResistance": 0
     },
     "Arkvulcan Vambraces Gamma": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 68,
+        "description": "Armguards made from special Arkveld materials. Its many scars evoke the ambition of the Arch-tempered.",
+        "dragonResistance": -3,
+        "fireResistance": 2,
         "groupSkill": [
             "Lord's Soul"
         ],
         "iceResistance": 0,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Arkveld's Hunger"
         ],
@@ -204,7 +204,7 @@
             1,
             1
         ],
-        "thunderResistance": 0,
+        "thunderResistance": -1,
         "type": "arms",
         "waterResistance": 0
     },
@@ -230,6 +230,32 @@
         "thunderResistance": -2,
         "type": "arms",
         "waterResistance": -2
+    },
+    "Azure Age Sleeve Alpha": {
+        "defense": 66,
+        "description": "Armor that glitters like the azure star. Oh wild heart, cut down the wind, and blaze a path to a new era.",
+        "dragonResistance": 3,
+        "fireResistance": 2,
+        "groupSkill": [
+            "Fortifying Pelt"
+        ],
+        "iceResistance": 0,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [
+            "Leviathan's Fury"
+        ],
+        "skills": {
+            "Adrenaline Rush": 1,
+            "Constitution": 1,
+            "Latent Power": 1
+        },
+        "slots": [
+            3
+        ],
+        "thunderResistance": 0,
+        "type": "arms",
+        "waterResistance": 4
     },
     "Balahara Vambraces": {
         "defense": 12,
@@ -1517,6 +1543,30 @@
         "type": "arms",
         "waterResistance": 1
     },
+    "Gala Suit Cuffs Alpha": {
+        "defense": 66,
+        "description": "Dapper arm protection. The delicate gloves genteelly convey gratitude to all you meet.",
+        "dragonResistance": 4,
+        "fireResistance": 1,
+        "groupSkill": [
+            "Festival Spirit"
+        ],
+        "iceResistance": 1,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [],
+        "skills": {
+            "Maximum Might": 2,
+            "Peak Performance": 2
+        },
+        "slots": [
+            1,
+            1
+        ],
+        "thunderResistance": 1,
+        "type": "arms",
+        "waterResistance": 1
+    },
     "Gogmazios Vambraces Alpha": {
         "defense": 68,
         "description": "Gogmazios armguards. Their black claws smother daylight and shroud the world in blackness.",
@@ -1553,7 +1603,7 @@
         "rarity": 8,
         "setSkill": [
             "Blangonga's Spirit",
-            "Guardian Arkveld's Vitality"
+            "Gogmapocalypse"
         ],
         "skills": {
             "Agitator": 1,
@@ -2747,16 +2797,16 @@
         "waterResistance": 2
     },
     "Sororal Vambraces Alpha": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 66,
+        "description": "Armguards beloved by ace hunter Nadia. By her request, they were made to be able to handle ammo with finesse.",
+        "dragonResistance": 3,
+        "fireResistance": 4,
         "groupSkill": [
             "Glory's Favor"
         ],
-        "iceResistance": 0,
+        "iceResistance": 1,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Gore Magala's Tyranny"
         ],
@@ -2768,9 +2818,9 @@
         "slots": [
             2
         ],
-        "thunderResistance": 0,
+        "thunderResistance": 1,
         "type": "arms",
-        "waterResistance": 0
+        "waterResistance": 1
     },
     "Talioth Vambraces": {
         "defense": 4,

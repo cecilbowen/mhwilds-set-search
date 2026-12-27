@@ -215,6 +215,14 @@
         },
         "type": "talisman"
     },
+    "Chainblade Charm III": {
+        "effect": "A charm that grants the Flayer skill.",
+        "rarity": 8,
+        "skills": {
+            "Flayer": 3
+        },
+        "type": "talisman"
+    },
     "Challenger Charm I": {
         "effect": "A charm that grants the Agitator skill.",
         "rarity": 5,
@@ -476,6 +484,14 @@
         "rarity": 7,
         "skills": {
             "Weakness Exploit": 2
+        },
+        "type": "talisman"
+    },
+    "Exploiter Charm III": {
+        "effect": "A charm that grants the Weakness Exploit skill.",
+        "rarity": 8,
+        "skills": {
+            "Weakness Exploit": 3
         },
         "type": "talisman"
     },

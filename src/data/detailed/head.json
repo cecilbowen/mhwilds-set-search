@@ -223,16 +223,16 @@
         "waterResistance": 0
     },
     "Arkvulcan Helm Gamma": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 68,
+        "description": "Head armor made from special Arkveld materials. Its many scars evoke the dignity of the Arch-tempered.",
+        "dragonResistance": -3,
+        "fireResistance": 2,
         "groupSkill": [
             "Lord's Soul"
         ],
         "iceResistance": 0,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Arkveld's Hunger"
         ],
@@ -243,7 +243,7 @@
             2,
             1
         ],
-        "thunderResistance": 0,
+        "thunderResistance": -1,
         "type": "head",
         "waterResistance": 0
     },
@@ -293,6 +293,34 @@
         "thunderResistance": 2,
         "type": "head",
         "waterResistance": 2
+    },
+    "Azure Age Hair Alpha": {
+        "defense": 66,
+        "description": "Armor that glitters like the azure star. A stunning hairstyle, fit for a wild heart that dares to dream.",
+        "dragonResistance": 3,
+        "fireResistance": 2,
+        "groupSkill": [
+            "Fortifying Pelt"
+        ],
+        "iceResistance": 0,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [
+            "Leviathan's Fury"
+        ],
+        "skills": {
+            "Adrenaline Rush": 1,
+            "Constitution": 2,
+            "Latent Power": 1
+        },
+        "slots": [
+            1,
+            1,
+            1
+        ],
+        "thunderResistance": 0,
+        "type": "head",
+        "waterResistance": 4
     },
     "Azuz Headdress Alpha": {
         "defense": 44,
@@ -1853,6 +1881,30 @@
         "type": "head",
         "waterResistance": 1
     },
+    "Gala Suit Top Hat Alpha": {
+        "defense": 66,
+        "description": "Dapper head protection. The tall hat is what marks you a consummate noble.",
+        "dragonResistance": 4,
+        "fireResistance": 1,
+        "groupSkill": [
+            "Festival Spirit"
+        ],
+        "iceResistance": 1,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [],
+        "skills": {
+            "Divine Blessing": 2,
+            "Item Prolonger": 3
+        },
+        "slots": [
+            3,
+            2
+        ],
+        "thunderResistance": 1,
+        "type": "head",
+        "waterResistance": 1
+    },
     "Gelidron Mask Alpha": {
         "defense": 66,
         "description": "A stunning replica of a Gelidron head. If it looks like there isn't a single thought behind those eyes, it's because it's true.",
@@ -1889,6 +1941,7 @@
         "rank": "high",
         "rarity": 8,
         "setSkill": [
+            "Zoh Shia's Pulse",
             "Gogmapocalypse"
         ],
         "skills": {
@@ -1913,7 +1966,8 @@
         "rank": "high",
         "rarity": 8,
         "setSkill": [
-            "Guardian Arkveld's Vitality"
+            "Guardian Arkveld's Vitality",
+            "Gogmapocalypse"
         ],
         "skills": {
             "Elemental Absorption": 2,
@@ -3168,6 +3222,27 @@
         "type": "head",
         "waterResistance": -2
     },
+    "Rompomask Alpha": {
+        "defense": 68,
+        "description": "Head armor that replicates the head of a Rompopolo. Be aware that the use of poison gas is prohibited.",
+        "dragonResistance": 1,
+        "fireResistance": 0,
+        "groupSkill": [
+            "Buttery Leathercraft"
+        ],
+        "iceResistance": 0,
+        "rank": "high",
+        "rarity": 8,
+        "setSkill": [],
+        "skills": {
+            "Counterstrike": 2,
+            "Resentment": 5
+        },
+        "slots": [],
+        "thunderResistance": 0,
+        "type": "head",
+        "waterResistance": -3
+    },
     "Rompopolo Helm": {
         "defense": 18,
         "description": "Rompopolo head armor. The mask is needed to ward off the material's residual toxins.",
@@ -3385,16 +3460,16 @@
         "waterResistance": -1
     },
     "Sororal Earrings Alpha": {
-        "defense": 0,
-        "description": "[no gear description in database]",
-        "dragonResistance": 0,
-        "fireResistance": 0,
+        "defense": 66,
+        "description": "Head armor beloved by ace hunter Nadia. These earrings somehow heighten your intuition.",
+        "dragonResistance": 3,
+        "fireResistance": 4,
         "groupSkill": [
             "Glory's Favor"
         ],
-        "iceResistance": 0,
+        "iceResistance": 1,
         "rank": "high",
-        "rarity": 1,
+        "rarity": 8,
         "setSkill": [
             "Gore Magala's Tyranny"
         ],
@@ -3406,9 +3481,9 @@
             1,
             1
         ],
-        "thunderResistance": 0,
+        "thunderResistance": 1,
         "type": "head",
-        "waterResistance": 0
+        "waterResistance": 1
     },
     "Square Glasses Alpha": {
         "defense": 48,

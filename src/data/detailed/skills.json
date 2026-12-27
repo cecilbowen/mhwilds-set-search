@@ -64,7 +64,7 @@
         "description": "Grants resistance against impairments to mobility while in water, oilsilt, or streams.",
         "icon": "meditate",
         "levels": [
-            "Negates the effects of muddy streams, nullifies slowing from water and oilsilt, and reduces slowing from heavy oil.",
+            "Negates the effects of muddy streams, nullifies slowing from water and oilsilt, and reduces slowing from drakesbone oil.",
             "Also negates the effects of waves."
         ],
         "type": "armor"
@@ -271,7 +271,7 @@
         "type": "armor"
     },
     "Constitution": {
-        "description": "Reduces stamina depletion when evading, blocking, or doing certain other actions.",
+        "description": "Reduces stamina depletion from evading or performing certain other actions.",
         "icon": "stamina",
         "levels": [
             "Reduces fixed stamina depletion by 10%.",
@@ -293,7 +293,15 @@
         "type": "armor"
     },
     "Convert Thunder Resistance": {
-        "description": "Increase to your weapon's elemental attack proportional to your thunder resistance.",
+        "description": "Increases your weapon's elemental attack proportional to your thunder resistance.",
+        "icon": "elemental",
+        "levels": [
+            "Activates skill effect."
+        ],
+        "type": "weapon"
+    },
+    "Convert Water Resistance": {
+        "description": "Increases your weapon's elemental attack proportional to your water resistance.",
         "icon": "elemental",
         "levels": [
             "Activates skill effect."
@@ -1045,6 +1053,14 @@
             "Activates skill effect."
         ],
         "type": "armor"
+    },
+    "Shattering Reflection": {
+        "description": "Level 3 charged slashes deal area-of-effect damage upon hitting the ground.",
+        "icon": "attack",
+        "levels": [
+            "Activates skill effect."
+        ],
+        "type": "weapon"
     },
     "Shock Absorber": {
         "description": "Disables damage reactions when you hit a friend or when a friend hits you.",
